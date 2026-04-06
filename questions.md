@@ -1,7 +1,11 @@
 Terraform Question and ans
 
 Q1  When terraform apply fails midway, first review the error in the terminal, check which resources were created using terraform state list or the cloud console, then run terraform plan to verify the current state. Fix the error, and re-run terraform apply. Terraform will reconcile and safely continue without breaking existing infrastructure.”
+
+
 Ans   : When terraform apply fails midway, first review the error in the terminal, check which resources were created using terraform state list or the cloud console, then run terraform plan to verify the current state. Fix the error, and re-run terraform apply. Terraform will reconcile and safely continue without breaking existing infrastructure.”
+
+
 Q. “If the Terraform state file is corrupted, first restore it from terraform.tfstate.backup and validate using terraform state list. If recovery fails, re-import existing resources using terraform import. Always verify with terraform plan before applying changes.”
 
 ANS “If the Terraform state file is corrupted, first restore it from terraform.tfstate.backup and validate using terraform state list. If recovery fails, re-import existing resources using terraform import. Always verify with terraform plan before applying changes.”
